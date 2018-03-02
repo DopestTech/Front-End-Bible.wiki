@@ -3,12 +3,15 @@
 <br>
 <h4>Description 📋 </h4>
 <br>
-<br>
 Give your text an awesome neon glow effect.
 <br>
 <br>
-<h4>Example 👁‍🗨 </h4>
+<h4>File 📄 </h4>
 <br>
+<a href="https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Glowing-Text.css">https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Glowing-Text.css</a>
+<br>
+<br>
+<h4>Example 👁‍🗨 </h4>
 <br>
 <em>Coming soon...</em>
 
@@ -20,12 +23,15 @@ Give your text an awesome neon glow effect.
 <br>
 <h4>Description 📋 </h4>
 <br>
-<br>
 Creates a gradient of colours on any text using webkit.
 <br>
 <br>
-<h4>Example 👁‍🗨 </h4>
+<h4>File 📄 </h4>
 <br>
+<a href="https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Gradient-text.css">https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Gradient-text.css</a>
+<br>
+<br>
+<h4>Example 👁‍🗨 </h4>
 <br>
 <em>Coming soon...</em>
 
@@ -38,11 +44,15 @@ Creates a gradient of colours on any text using webkit.
 <h4>Description 📋 </h4>
 <br>
 <br>
-Make links display on a web page with a gradient underline. Also, make that same gradient underline expand to cover the link text when you hover your cursor over the link. 
+Make links display on a web page with a gradient underline. Also, make that same gradient underline expand to cover the link text when you hover your cursor over the link.
+<br>
+<br>
+<h4>File 📄 </h4>
+<br>
+<a href="https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Link-Gradient-Underline-and-Hover-Highlight.css">https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Link-Gradient-Underline-and-Hover-Highlight.css</a>
 <br>
 <br>
 <h4>Example 👁‍🗨 </h4>
-<br>
 <br>
 [[https://github.com/jeremybbauer/images-for-github-projects/blob/master/Front-End-Bible/link-gradient-underline-highlight-style-example.gif|alt=Screen recording of the code example]]
 
@@ -59,8 +69,12 @@ Make links display on a web page with a gradient underline. Also, make that same
 A border running around the outside of the whole web page.
 <br>
 <br>
-<h4>Example 👁‍🗨 </h4>
+<h4>File 📄 </h4>
 <br>
+<a href="https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Outer-Border.css">https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Outer-Border.css</a>
+<br>
+<br>
+<h4>Example 👁‍🗨 </h4>
 <br>
 <em>Coming soon...</em>
 
@@ -76,8 +90,12 @@ A border running around the outside of the whole web page.
 A small mouse symbol with a moving scroll button.
 <br>
 <br>
-<h4>Example 👁‍🗨 </h4>
+<h4>File 📄 </h4>
 <br>
+<a href="https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Scroll-Animation.css">https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Scroll-Animation.css</a>
+<br>
+<br>
+<h4>Example 👁‍🗨 </h4>
 <br>
 <em>Coming soon...</em>
 
@@ -93,8 +111,12 @@ A small mouse symbol with a moving scroll button.
 A simple background gradient.
 <br>
 <br>
-<h4>Example 👁‍🗨 </h4>
+<h4>File 📄 </h4>
 <br>
+<a href="https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Simple-Gradient.css">https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Simple-Gradient.css</a>
+<br>
+<br>
+<h4>Example 👁‍🗨 </h4>
 <br>
 <em>Coming soon...</em>
 
@@ -110,8 +132,12 @@ A simple background gradient.
 Creates a stitched style border to a div with rounded corners and box shadow.
 <br>
 <br>
-<h4>Example 👁‍🗨 </h4>
+<h4>File 📄 </h4>
 <br>
+<a href="https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Stitched-Border.css">https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Stitched-Border.css</a>
+<br>
+<br>
+<h4>Example 👁‍🗨 </h4>
 <br>
 <em>Coming soon...</em>
 
@@ -124,11 +150,12 @@ Creates a stitched style border to a div with rounded corners and box shadow.
 <h4>Description 📋 </h4>
 <br>
 <br>
-A simple animation to give the appearance of text being typed.
+<h4>File 📄 </h4>
+<br>
+<a href="https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Typewrite-animation.css">https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Typewrite-animation.css</a>
 <br>
 <br>
 <h4>Example 👁‍🗨 </h4>
-<br>
 <br>
 <em>Coming soon...</em>
 
@@ -144,8 +171,12 @@ A simple animation to give the appearance of text being typed.
 Make a responsive gallery of projects for your portfolio with flexbox.
 <br>
 <br>
-<h4>Example 👁‍🗨 </h4>
+<h4>File 📄 </h4>
 <br>
+<a href="https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Responsive-Flexbox-Projects.css">https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/CSS/Responsive-Flexbox-Projects.css</a>
+<br>
+<br>
+<h4>Example 👁‍🗨 </h4>
 <br>
 <https://codepen.io/ntjnh/full/gvZmGr>
 
@@ -162,8 +193,13 @@ Make a responsive gallery of projects for your portfolio with flexbox.
 <br>
 A neat animation to use on headings, subheadings or wherever you want!<br>
 <br>
-<h4>Example 👁‍🗨 </h4>
 <br>
+<h4>File 📄 </h4>
+<br>
+<a href="https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/Javascript/Word-Scramble.js">https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/Javascript/Word-Scramble.js</a>
+<br>
+<br>
+<h4>Example 👁‍🗨 </h4>
 <br>
 <em>Coming soon...</em>
 
@@ -178,8 +214,13 @@ A neat animation to use on headings, subheadings or wherever you want!<br>
 <br>
 A simple konami code event handler, to add extra spice to your website.<br>
 <br>
-<h4>Example 👁‍🗨 </h4>
 <br>
+<h4>File 📄 </h4>
+<br>
+<a href="https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/Javascript/Konami-Code-Event.js">https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/Javascript/Konami-Code-Event.js</a>
+<br>
+<br>
+<h4>Example 👁‍🗨 </h4>
 <br>
 <https://codepen.io/Romchy/pen/bLxZEE?editors=1010>
 <br>
@@ -191,8 +232,13 @@ A simple konami code event handler, to add extra spice to your website.<br>
 <br>
 Changing a set piece of text (<br>) when a button is clicked (<button>) using Event Listeners.<br>
 <br>
-<h4>Example 👁‍🗨 </h4>
 <br>
+<h4>File 📄 </h4>
+<br>
+<a href="https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/Javascript/Change-Text-With-Button.js">https://github.com/JABedford/Front-End-Bible/blob/master/Tips%20%26%20Tricks/Javascript/Change-Text-With-Button.js</a>
+<br>
+<br>
+<h4>Example 👁‍🗨 </h4>
 <br>
 <em>Coming soon...</em>
 
